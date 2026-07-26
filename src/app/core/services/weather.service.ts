@@ -2,7 +2,8 @@ import { Injectable, inject } from '@angular/core';
 import {HttpClient, HttpErrorResponse} from '@angular/common/http';
 import { Observable, map } from 'rxjs';
 import {CitySuggestion, ForecastDay, Weather} from '../models/weather.model';
-import {environment} from '../../../environments/enviroment';
+import {environment} from '../../../environments/environment';
+
 
 @Injectable({
   providedIn: 'root'
