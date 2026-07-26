@@ -2,7 +2,7 @@
 
 Aplicación web del tiempo desarrollada con **Angular 20** y **Tailwind CSS**, que consume la API de **OpenWeatherMap** para mostrar el clima actual y la previsión de 5 días de cualquier ciudad del mundo.
 
-🔗 **[Ver demo en vivo](URL_PENDIENTE)**
+🔗 **[Ver demo en vivo](https://weather-app-raquel.vercel.app/)**
 
 ![Captura de la aplicación](./docs/screenshot.png)
 
